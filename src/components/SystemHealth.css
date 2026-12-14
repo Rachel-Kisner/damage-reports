@@ -1,0 +1,79 @@
+/* SYSTEM HEALTH - NEW FILE: same look as the other management screens */
+.system-health {
+  min-width: 0;
+}
+
+.system-health__title {
+  margin: 0 0 18px;
+  color: #172b4d;
+  font-size: clamp(1.45rem, 3vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.system-health__groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.system-health__group {
+  padding: 18px 20px;
+  border: 1px solid #dfe6ef;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(23 43 77 / 6%);
+}
+
+.system-health__group h3 {
+  margin: 0 0 12px;
+  color: #52647a;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.system-health__group dl {
+  margin: 0;
+}
+
+.system-health__metric {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.system-health__metric:last-child {
+  border-bottom: 0;
+}
+
+.system-health__metric dt {
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+.system-health__metric dd {
+  margin: 0;
+  color: #172b4d;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.system-health__state {
+  margin: 32px 0;
+  padding: 18px 20px;
+  border: 1px solid #dfe6ef;
+  border-radius: 12px;
+  background: #fff;
+  color: #334155;
+}
+
+.system-health__state--error {
+  border-color: #fecaca;
+  background: #fff7f7;
+  color: #b42318;
+}

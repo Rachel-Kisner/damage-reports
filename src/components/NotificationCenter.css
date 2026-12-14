@@ -1,0 +1,94 @@
+.notification-center {
+  min-width: 0;
+}
+
+.notification-center__title {
+  margin: 0 0 18px;
+  color: #172b4d;
+  font-size: clamp(1.45rem, 3vw, 1.8rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.notification-mode {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  color: #334155;
+  font-size: 0.9rem;
+}
+
+.notification-mode select {
+  min-width: 210px;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #172b4d;
+}
+
+.notification-mode__error {
+  margin: 0;
+  color: #b42318;
+}
+
+.notification-center__table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #dfe6ef;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(23 43 77 / 6%);
+}
+
+.notification-center table {
+  width: 100%;
+  min-width: 1040px;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+}
+
+.notification-center th,
+.notification-center td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e8edf3;
+  white-space: nowrap;
+}
+
+.notification-center th {
+  background: #f5f8fc;
+  color: #52647a;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.notification-center td {
+  color: #26364a;
+  font-size: 0.9rem;
+}
+
+.notification-center tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.notification-center tbody tr:hover {
+  background: #f8fbff;
+}
+
+.notification-center__state {
+  margin: 32px 0;
+  padding: 18px 20px;
+  border: 1px solid #dfe6ef;
+  border-radius: 12px;
+  background: #fff;
+  color: #334155;
+}
+
+.notification-center__state--error {
+  border-color: #fecaca;
+  background: #fff7f7;
+  color: #b42318;
+}

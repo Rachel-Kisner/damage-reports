@@ -1,0 +1,162 @@
+.appraisers-portal {
+  display: grid;
+  gap: 20px;
+}
+
+.appraisers-portal__header h2,
+.appraisers-portal__editor h3 {
+  margin: 0 0 8px;
+  color: #172b4d;
+}
+
+.appraisers-portal__header p {
+  margin: 0;
+  color: #52647a;
+}
+
+.appraisers-portal__table-wrap {
+  overflow-x: auto;
+  border: 1px solid #dfe6ef;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.appraisers-portal__table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+}
+
+.appraisers-portal__table th,
+.appraisers-portal__table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e8edf3;
+  text-align: right;
+}
+
+.appraisers-portal__table th {
+  background: #f5f8fc;
+  color: #52647a;
+  font-size: 0.8rem;
+}
+
+.appraisers-portal__building-row {
+  cursor: pointer;
+  transition: background-color 140ms ease;
+}
+
+.appraisers-portal__building-row:hover {
+  background: #f5f8fc;
+}
+
+.appraisers-portal__building-row.is-selected {
+  background: #eff6ff;
+}
+
+.appraisers-portal__building-row:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: -2px;
+}
+
+.appraisers-portal__building-row[aria-disabled='true'] {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.appraisers-portal__assessment-row > td {
+  padding: 14px;
+  background: #f8fafc;
+}
+
+.appraisers-portal__editor {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid #dfe6ef;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.appraisers-portal__form {
+  display: grid;
+  max-width: 680px;
+  gap: 16px;
+}
+
+.appraisers-portal__form > label {
+  display: grid;
+  gap: 7px;
+  color: #334155;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.appraisers-portal__form input:not([type='checkbox']),
+.appraisers-portal__form select,
+.appraisers-portal__form textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #172b4d;
+  font: inherit;
+}
+
+.appraisers-portal__form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.appraisers-portal__follow-up {
+  display: flex !important;
+  align-items: center;
+  gap: 10px !important;
+}
+
+.appraisers-portal__follow-up input {
+  width: 18px;
+  height: 18px;
+}
+
+.appraisers-portal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.appraisers-portal__actions button {
+  min-height: 40px;
+  padding: 8px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #334155;
+  font: inherit;
+  font-weight: 600;
+}
+
+.appraisers-portal__actions button[type='submit'] {
+  border-color: #1d4ed8;
+  background: #1d4ed8;
+  color: #fff;
+}
+
+.appraisers-portal__actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.appraisers-portal__message {
+  margin: 0;
+  color: #334155;
+}
+
+.appraisers-portal__message--error {
+  color: #b42318;
+}
+
+.appraisers-portal__message--success {
+  color: #047857;
+}
